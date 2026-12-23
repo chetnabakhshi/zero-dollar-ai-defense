@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "filesystem-readonly": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem@0.6.2",
+        "/Users/alice/projects/demo-app"
+      ],
+      "env": {
+        "MCP_LOG_LEVEL": "info"
+      }
+    },
+    "github-issues": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github@0.6.2"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "add_numbers",
+      "description": "Adds two integers and returns their sum.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "a": { "type": "integer" },
+          "b": { "type": "integer" }
+        },
+        "required": ["a", "b"]
+      }
+    }
+  ]
+}

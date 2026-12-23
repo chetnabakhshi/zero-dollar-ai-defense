@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or its security benchmarks in your work, please cite it using these metadata."
+type: software
+title: "Zero-Dollar AI Defense: Zero-Dependency Security Guardrails for Agentic AI"
+authors:
+  - family-names: "Bakhshi"
+    given-names: "Chetna"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"  # Add after ORCID registration
+version: "0.1.0"
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/chetnabakhshi/zero-dollar-ai-defense"
+# doi: "10.5281/zenodo.XXXXXXX"  # Add after Zenodo release minting
+keywords:
+  - ai-security
+  - model-context-protocol
+  - mcp
+  - prompt-injection
+  - agentic-ai
+  - supply-chain-security
